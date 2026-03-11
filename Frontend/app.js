@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://ai-movie-sentiment-api.onrender.com";
 const reviewText = document.getElementById("reviewText");
 const analyzeBtn = document.getElementById("analyzeBtn");
 const sentimentText = document.getElementById("sentimentText");
