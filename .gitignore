@@ -1,0 +1,10 @@
+﻿__pycache__/
+.ipynb_checkpoints/
+.history/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# ignore model weights
+model/sentiment_model/model.safetensors

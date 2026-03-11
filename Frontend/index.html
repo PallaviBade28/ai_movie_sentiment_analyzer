@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Movie Sentiment Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="title">AI MOVIE SENTIMENT ANALYZER</h1>
+      <p class="subtitle">RoBERTa-powered mood detection for movie reviews.</p>
+      <div class="floating-posters">
+        <button class="poster poster-button active" data-genre="Action" type="button">Action</button>
+        <button class="poster poster-button" data-genre="Drama" type="button">Drama</button>
+        <button class="poster poster-button" data-genre="Sci-Fi" type="button">Sci-Fi</button>
+        <button class="poster poster-button" data-genre="Thriller" type="button">Thriller</button>
+      </div>
+    </section>
+
+    <section class="analyzer">
+      <h2>Sentiment Analyzer</h2>
+      <textarea id="reviewText" placeholder="Paste a movie review here..."></textarea>
+      <button id="analyzeBtn" type="button">Analyze</button>
+    </section>
+
+    <section class="movies">
+      <h2>Popular Movies</h2>
+      <p id="moviesMeta">Loading movie ranking...</p>
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card"><h3>Loading...</h3><p>Please wait.</p></article>
+      </div>
+    </section>
+
+    <section class="result-panel" id="resultPanel" aria-live="polite">
+      <h2>Result</h2>
+      <p id="sentimentText">Sentiment: -</p>
+      <p id="confidenceText">Confidence: -</p>
+      <div class="confidence-wrap">
+        <div class="confidence-bar" id="confidenceBar"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
